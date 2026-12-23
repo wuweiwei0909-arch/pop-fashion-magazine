@@ -6,6 +6,9 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // Support GitHub Pages subpath deployment via VITE_BASE_PATH
+    // (defaults to '/' for local development and custom-domain deployments).
+    base: process.env.VITE_BASE_PATH || '/',
     plugins: [
       react(),
       tailwindcss(),
