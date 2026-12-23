@@ -1,0 +1,6 @@
+{
+  "name": "POP! 2K",
+  "description": "普普風 Y2K 線上時尚雜誌：互動明星穿搭 Lookbook、獨家人物專訪、趨勢熱度分析與嚴選單品目錄。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

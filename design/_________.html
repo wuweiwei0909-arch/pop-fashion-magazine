@@ -1,0 +1,529 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>時尚單品與品牌目錄 | POP! 2K</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="c3ca19845ef55a3e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'pop-pink': '#E6005C',
+        'pop-cyan': '#0095F8',
+        'pop-yellow': '#FFE170',
+        'comic-ink': '#111111',
+        'comic-paper': '#FFFDF7',
+        'light-primary': '#B80048',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E6005C',
+        'light-on-primary-container': '#FFFBFF',
+        'light-secondary': '#0061A5',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#0095F8',
+        'light-on-secondary-container': '#002B4E',
+        'light-tertiary': '#705D00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#CAA900',
+        'light-on-tertiary-container': '#4C3F00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F7',
+        'light-on-background': '#281719',
+        'light-surface': '#FFF8F7',
+        'light-surface-dim': '#F2D2D6',
+        'light-surface-bright': '#FFF8F7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0F1',
+        'light-surface-container': '#FFE9EA',
+        'light-surface-container-high': '#FFE1E4',
+        'light-surface-container-highest': '#FBDBDE',
+        'light-on-surface': '#281719',
+        'light-surface-variant': '#FFD9DD',
+        'light-on-surface-variant': '#5C3F43',
+        'light-outline': '#906E73',
+        'light-outline-variant': '#E5BCC1',
+        'light-inverse-surface': '#3F2B2E',
+        'light-inverse-on-surface': '#FFECEE',
+        'light-inverse-primary': '#FFB2BD',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB2BD',
+        'dark-on-primary': '#670025',
+        'dark-primary-container': '#E6005C',
+        'dark-on-primary-container': '#FFFBFF',
+        'dark-secondary': '#9FCAFF',
+        'dark-on-secondary': '#003259',
+        'dark-secondary-container': '#0E9AFF',
+        'dark-on-secondary-container': '#003055',
+        'dark-tertiary': '#E9C400',
+        'dark-on-tertiary': '#3A3000',
+        'dark-tertiary-container': '#CAA900',
+        'dark-on-tertiary-container': '#4C3F00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1F0F11',
+        'dark-on-background': '#FBDBDE',
+        'dark-surface': '#1F0F11',
+        'dark-surface-dim': '#1F0F11',
+        'dark-surface-bright': '#493437',
+        'dark-surface-container-lowest': '#190A0C',
+        'dark-surface-container-low': '#281719',
+        'dark-surface-container': '#2D1B1D',
+        'dark-surface-container-high': '#382528',
+        'dark-surface-container-highest': '#442F32',
+        'dark-on-surface': '#FBDBDE',
+        'dark-surface-variant': '#5C3F43',
+        'dark-on-surface-variant': '#E5BCC1',
+        'dark-outline': '#AC888C',
+        'dark-outline-variant': '#5C3F43',
+        'dark-inverse-surface': '#FBDBDE',
+        'dark-inverse-on-surface': '#3F2B2E',
+        'dark-inverse-primary': '#BD004A',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Ultra"', 'sans-serif'],
+        'headline': ['"Noto Sans TC"', 'sans-serif'],
+        'title': ['"Noto Sans TC"', 'sans-serif'],
+        'body': ['"Noto Sans TC"', 'sans-serif'],
+        'label': ['"Chivo Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '900' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '900' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@700&amp;family=Noto+Sans+TC:wght@400;700;900&amp;family=Ultra&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+  <style>
+    .pop-shadow { box-shadow: 4px 4px 0px #111111; }
+    .pop-shadow-sm { box-shadow: 2px 2px 0px #111111; }
+    .pop-btn, .cat-chip, .brand-card {
+      transition: transform 220ms cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 220ms cubic-bezier(0.34, 1.56, 0.64, 1), background-color 150ms ease;
+    }
+    .pop-btn:hover:not(:disabled), .cat-chip:hover, .brand-card:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 5px 5px 0px #111111;
+    }
+    .pop-btn:active:not(:disabled), .cat-chip:active, .brand-card:active {
+      transform: translate(3px, 3px) scale(0.95);
+      box-shadow: 1px 1px 0px #111111;
+    }
+    @keyframes celebDance {
+      0%   { transform: scale(1.03) translate(0px, 0px) rotate(0deg); }
+      12%  { transform: scale(1.06) translate(-4px, -7px) rotate(-1.8deg); }
+      25%  { transform: scale(1.02) translate(0px, 2px) rotate(0deg); }
+      37%  { transform: scale(1.06) translate(4px, -7px) rotate(1.8deg); }
+      50%  { transform: scale(1.03) translate(0px, 0px) rotate(0deg); }
+      62%  { transform: scale(1.07) translate(-5px, -9px) rotate(-2.2deg); }
+      75%  { transform: scale(1.02) translate(0px, 3px) rotate(0.5deg); }
+      87%  { transform: scale(1.07) translate(5px, -8px) rotate(2.2deg); }
+      100% { transform: scale(1.03) translate(0px, 0px) rotate(0deg); }
+    }
+    .celeb-alive {
+      animation: celebDance 1.8s cubic-bezier(0.36, 0.07, 0.19, 0.97) infinite;
+      will-change: transform;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pop-btn, .cat-chip, .brand-card, .celeb-alive { transition: none; animation: none; }
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-comic-paper text-comic-ink antialiased">
+  <div class="min-h-screen max-w-md mx-auto bg-comic-paper flex flex-col pb-24 relative border-x-2 border-comic-ink">
+
+    <!-- Top Masthead (Shell Parity) -->
+    <header class="sticky top-0 z-30 bg-comic-paper border-b-2 border-comic-ink px-page-margin py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../magazine-home/MagazineHome.html" class="inline-flex items-center gap-gutter-xs shrink-0">
+          <span data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-comic-ink tracking-tight">POP! 2K</span>
+        </a>
+        <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="label-sm" class="font-label text-label-sm bg-pop-yellow text-comic-ink border-2 border-comic-ink px-gutter-xs py-0.5 rounded-sm tabular-nums whitespace-nowrap shrink-0">ISSUE // 04</span>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="搜尋單品與品牌" class="pop-btn pop-shadow-sm inline-flex items-center justify-center w-10 h-10 bg-comic-paper text-comic-ink border-2 border-comic-ink rounded-full transition-transform duration-state-change ease-state-change hover:bg-pop-yellow">
+          <span class="material-symbols-outlined">search</span>
+        </button>
+        <button data-component-id="button-icon-menu" data-component-type="button" data-component-variant="icon" type="button" aria-label="開啟單元選單" class="pop-btn pop-shadow-sm inline-flex items-center justify-center w-10 h-10 bg-pop-pink text-light-on-primary border-2 border-comic-ink rounded-full transition-transform duration-state-change ease-state-change hover:bg-light-primary">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Category Filter Chips -->
+    <nav aria-label="單品分類篩選" class="px-page-margin py-gutter-sm border-b-2 border-comic-ink bg-light-surface-container-low flex items-center gap-gutter-sm overflow-x-auto no-scrollbar">
+      <button data-component-id="chip-filter-active" data-component-type="chip" data-component-variant="filter" data-cat="all" aria-pressed="true" type="button" class="cat-chip pop-shadow-sm shrink-0 inline-flex items-center px-gutter-md py-gutter-xs bg-comic-ink text-pop-yellow border-2 border-comic-ink rounded-full font-label text-label-lg">
+        <span data-design-text-token="label-lg">全部單品</span>
+      </button>
+      <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-cat="apparel" aria-pressed="false" type="button" class="cat-chip pop-shadow-sm shrink-0 inline-flex items-center px-gutter-md py-gutter-xs bg-comic-paper text-comic-ink border-2 border-comic-ink rounded-full font-label text-label-lg hover:bg-pop-yellow">
+        <span data-design-text-token="label-lg">外套服飾</span>
+      </button>
+      <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-cat="bags" aria-pressed="false" type="button" class="cat-chip pop-shadow-sm shrink-0 inline-flex items-center px-gutter-md py-gutter-xs bg-comic-paper text-comic-ink border-2 border-comic-ink rounded-full font-label text-label-lg hover:bg-pop-yellow">
+        <span data-design-text-token="label-lg">包款配件</span>
+      </button>
+      <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-cat="eyewear" aria-pressed="false" type="button" class="cat-chip pop-shadow-sm shrink-0 inline-flex items-center px-gutter-md py-gutter-xs bg-comic-paper text-comic-ink border-2 border-comic-ink rounded-full font-label text-label-lg hover:bg-pop-yellow">
+        <span data-design-text-token="label-lg">墨鏡鞋履</span>
+      </button>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col gap-gutter-xl px-page-margin py-gutter-md">
+
+      <!-- Page Heading -->
+      <section class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">CATALOG // 2026 冬季嚴選</span>
+        <h1 data-component-id="typography-headline" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-comic-ink text-balance">時尚單品與品牌目錄</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+          收錄本期明星穿搭同款與 Y2K 獨立品牌限量單品，點擊「+」立即查看詳細規格與官網連結。
+        </p>
+      </section>
+
+      <!-- Brand Directory Strip -->
+      <section class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between border-b-2 border-comic-ink pb-gutter-xs">
+          <h2 data-component-id="typography-headline-md" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-md" class="font-headline text-headline-md text-comic-ink">精選品牌 // BRANDS</h2>
+          <button id="reset-brand" type="button" class="font-label text-label-sm text-light-secondary hover:underline">顯示全部</button>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button type="button" data-brand="NEON TOKYO" class="brand-card pop-shadow-sm text-left bg-light-surface-container-lowest border-2 border-comic-ink rounded p-gutter-sm flex flex-col gap-0.5 hover:bg-pop-yellow transition-colors">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-comic-ink">NEON TOKYO</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">街頭漆皮實驗</span>
+          </button>
+          <button type="button" data-brand="CYBER BUNNY" class="brand-card pop-shadow-sm text-left bg-light-surface-container-lowest border-2 border-comic-ink rounded p-gutter-sm flex flex-col gap-0.5 hover:bg-pop-yellow transition-colors">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-comic-ink">CYBER BUNNY</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">液態銀包袋</span>
+          </button>
+          <button type="button" data-brand="HYPER GLO" class="brand-card pop-shadow-sm text-left bg-light-surface-container-lowest border-2 border-comic-ink rounded p-gutter-sm flex flex-col gap-0.5 hover:bg-pop-yellow transition-colors">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-comic-ink">HYPER GLO</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">無框眼鏡與耳機</span>
+          </button>
+          <button type="button" data-brand="STAR POWER" class="brand-card pop-shadow-sm text-left bg-light-surface-container-lowest border-2 border-comic-ink rounded p-gutter-sm flex flex-col gap-0.5 hover:bg-pop-yellow transition-colors">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-comic-ink">STAR POWER</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">千禧厚底鞋履</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Product Grid (6 Items) -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between border-b-2 border-comic-ink pb-gutter-xs">
+          <h2 data-component-id="typography-headline-md" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-md" class="font-headline text-headline-md text-comic-ink">單品總覽 // ITEMS</h2>
+          <span id="item-count" data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary tabular-nums whitespace-nowrap">共 6 件</span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-md items-stretch">
+          <!-- 1 -->
+          <article data-item-cat="eyewear" data-item-brand="HYPER GLO" data-component-id="card-product-grid" data-component-type="card" data-component-variant="action" class="catalog-item pop-shadow h-full bg-light-surface-container-lowest border-2 border-comic-ink rounded-md overflow-hidden flex flex-col">
+            <div class="relative overflow-hidden border-b-2 border-comic-ink bg-pop-yellow">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBzpdn6U9gpiLyysxfhgtotCpaoAhZuON1EHPyLO2BskYNEo1zKnW_SP3J0xfL2ogRqlRzE2wsqS1FgbBjDLOS4bU3_HGzR4B912m7QfRHJ3v7XIBt8tEZiaSl4Uhtu1TY6Fcad-y7GiM6ZWD4Pqxwo83EsPELzmuUKcwJvPQik2fKeE_P9Yf7IoB0jMopBZTOU-tlydb-NKzsICZJD3Mj9kMBXFeBUlGqBU6Tz1GD-LNTpU4gazAv4rJYR9g" alt="無框粉紅鏡面墨鏡" class="celeb-alive w-full aspect-square object-cover block" data-stitch-original-src="b169b5b021993f01===../../images/product_sunglasses.jpg">
+              <span data-design-text-token="label-sm" class="absolute top-2 left-2 bg-comic-ink text-pop-yellow border-2 border-comic-paper px-gutter-xs rounded-sm font-label text-label-sm">LINDA 同款</span>
+            </div>
+            <div class="p-gutter-sm flex-1 flex flex-col justify-between gap-gutter-xs">
+              <div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">HYPER GLO</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-comic-ink">無框粉紅墨鏡</h3>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-xs">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary tabular-nums">NT$ 2,480</span>
+                <button type="button" data-quick-product="sunglasses" aria-label="查看無框粉紅鏡面墨鏡" class="w-8 h-8 rounded-full border-2 border-comic-ink bg-pop-yellow flex items-center justify-center hover:bg-pop-pink hover:text-light-on-primary transition-colors">
+                  <span class="material-symbols-outlined">add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article data-item-cat="apparel" data-item-brand="NEON TOKYO" data-component-id="card-product-grid" data-component-type="card" data-component-variant="action" class="catalog-item pop-shadow h-full bg-light-surface-container-lowest border-2 border-comic-ink rounded-md overflow-hidden flex flex-col">
+            <div class="relative overflow-hidden border-b-2 border-comic-ink bg-pop-cyan">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDLVxRa24LSl0o_39PdBEsPLCTvORjx34x51TZgiamUQz2L9XD5wKGioG8bLiKwHwxh4GG618FKqRU7lHScIL5z_jd074ymQBx7O8UTHjPWkeXtBaUaYjARxYnYMYH3tvo-lEXLq0z47bcbMWioRHbsEfWDefslJ4JPq_OYhdEJi51ZSRLpmIx5BIldCJoEq-NlTm8hT4EqISQrsAgf_MiKjgaX0t6vBmzCQY4xo3vUwljvJ2uB8Uc" alt="桃紅漆皮賽車短夾克" class="celeb-alive w-full aspect-square object-cover block" data-stitch-original-src="b320a4e12029a521===../../images/product_jacket.jpg">
+              <span data-design-text-token="label-sm" class="absolute top-2 left-2 bg-pop-yellow text-comic-ink border-2 border-comic-ink px-gutter-xs rounded-sm font-label text-label-sm">HOT</span>
+            </div>
+            <div class="p-gutter-sm flex-1 flex flex-col justify-between gap-gutter-xs">
+              <div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">NEON TOKYO</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-comic-ink">桃紅漆皮短夾克</h3>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-xs">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary tabular-nums">NT$ 4,680</span>
+                <button type="button" data-quick-product="jacket" aria-label="查看桃紅漆皮賽車短夾克" class="w-8 h-8 rounded-full border-2 border-comic-ink bg-pop-yellow flex items-center justify-center hover:bg-pop-pink hover:text-light-on-primary transition-colors">
+                  <span class="material-symbols-outlined">add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3 -->
+          <article data-item-cat="bags" data-item-brand="CYBER BUNNY" data-component-id="card-product-grid" data-component-type="card" data-component-variant="action" class="catalog-item pop-shadow h-full bg-light-surface-container-lowest border-2 border-comic-ink rounded-md overflow-hidden flex flex-col">
+            <div class="relative overflow-hidden border-b-2 border-comic-ink bg-comic-paper">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDAk_xQBqinQzTK6_oa-ISBAk5BVK3Oinlka4b3whzCBMIhhBg4dgZfOtqdk6xgTKvM2njdkgem8h1ZnuxR6NLP3yA34jrf7n-LROf-3dew_5r8SW01tc67BxPQiHDdkjZmAUM_0V_1bVA6NkYEC71dwjlLTNiuqlN8gngG422_4xJRCsDnybpqoHnRYlCkUEOVcRvO--p4BgIThasN7Jlnts_VlOSOoQ777H6jImt28pBmRE0" alt="液態銀鏈條法棍包" class="celeb-alive w-full aspect-square object-cover block" data-stitch-original-src="9692f53cdffaaf02===../../images/product_bag.jpg">
+              <span data-design-text-token="label-sm" class="absolute top-2 left-2 bg-pop-pink text-light-on-primary border-2 border-comic-ink px-gutter-xs rounded-sm font-label text-label-sm">NEW</span>
+            </div>
+            <div class="p-gutter-sm flex-1 flex flex-col justify-between gap-gutter-xs">
+              <div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">CYBER BUNNY</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-comic-ink">液態銀法棍包</h3>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-xs">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary tabular-nums">NT$ 3,280</span>
+                <button type="button" data-quick-product="bag" aria-label="查看液態銀鏈條法棍包" class="w-8 h-8 rounded-full border-2 border-comic-ink bg-pop-yellow flex items-center justify-center hover:bg-pop-pink hover:text-light-on-primary transition-colors">
+                  <span class="material-symbols-outlined">add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4 -->
+          <article data-item-cat="eyewear" data-item-brand="STAR POWER" data-component-id="card-product-grid" data-component-type="card" data-component-variant="action" class="catalog-item pop-shadow h-full bg-light-surface-container-lowest border-2 border-comic-ink rounded-md overflow-hidden flex flex-col">
+            <div class="relative overflow-hidden border-b-2 border-comic-ink bg-pop-yellow">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBEURkCPBKnOqRrGrfwfX-_0EHtR9DqLbAbrDXLzdYz_mXKmO_cqd48Jm2jgeKN_MnagMlDRiQbw2cvGarymO6M2_qKCd9z1Jr9732Llg0NJ_pPHBWnQqsYupbageyQTWNpXMaxU0oOTwL5KLEHUTfCraCgqK3bUSVIYiyPKVXfF88KX89jUgiSWfCUzf0N1AkIGJQMM8FLqepnKx1oLZUxqpHpp5506N31FOMoQ3m6Ae9IyGRK" alt="電光銀厚底太空長靴" class="celeb-alive w-full aspect-square object-cover block" data-stitch-original-src="7d07fc7418295775===../../images/product_boots.jpg">
+            </div>
+            <div class="p-gutter-sm flex-1 flex flex-col justify-between gap-gutter-xs">
+              <div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">STAR POWER</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-comic-ink">電光銀厚底長靴</h3>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-xs">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary tabular-nums">NT$ 5,480</span>
+                <button type="button" data-quick-product="boots" aria-label="查看電光銀厚底太空長靴" class="w-8 h-8 rounded-full border-2 border-comic-ink bg-pop-yellow flex items-center justify-center hover:bg-pop-pink hover:text-light-on-primary transition-colors">
+                  <span class="material-symbols-outlined">add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5 -->
+          <article data-item-cat="apparel" data-item-brand="NEON TOKYO" data-component-id="card-product-grid" data-component-type="card" data-component-variant="action" class="catalog-item pop-shadow h-full bg-light-surface-container-lowest border-2 border-comic-ink rounded-md overflow-hidden flex flex-col">
+            <div class="relative overflow-hidden border-b-2 border-comic-ink bg-pop-pink">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCY5GyrxxLBfogB2TkHxL_OYGGXY9LQjHH6WsIBSM6yzWx9W3SDsTaf7crQEcq8sHVLg8kMHvoWnJU_FF7lxWMUXC4sBSvktsXeBUDXo2K-W6hV3z74Cl24EWVvsIuEkCfKy_0yd2W5xOvhyvezx_aGVGxPdAV3-FCMGY-AiwxoK5oklqc2uvXJynEcsIfaUiDw7MQG732d-oTeHnJKBkY_ESXo5U22sa8Lwk6kpQIvfXNRlTrzFg" alt="水洗復古低腰丹寧短裙" class="celeb-alive w-full aspect-square object-cover block" data-stitch-original-src="afca8bf07b6c0054===../../images/product_skirt.jpg">
+            </div>
+            <div class="p-gutter-sm flex-1 flex flex-col justify-between gap-gutter-xs">
+              <div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">NEON TOKYO</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-comic-ink">低腰丹寧短裙</h3>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-xs">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary tabular-nums">NT$ 2,880</span>
+                <button type="button" data-quick-product="skirt" aria-label="查看水洗復古低腰丹寧短裙" class="w-8 h-8 rounded-full border-2 border-comic-ink bg-pop-yellow flex items-center justify-center hover:bg-pop-pink hover:text-light-on-primary transition-colors">
+                  <span class="material-symbols-outlined">add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6 -->
+          <article data-item-cat="bags" data-item-brand="HYPER GLO" data-component-id="card-product-grid" data-component-type="card" data-component-variant="action" class="catalog-item pop-shadow h-full bg-light-surface-container-lowest border-2 border-comic-ink rounded-md overflow-hidden flex flex-col">
+            <div class="relative overflow-hidden border-b-2 border-comic-ink bg-pop-cyan">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDS-kJumULY1lxZtQt_z6Rmo91zaDhw1txrvjNNNxeVRoYfN92jRQZUo6pozcinsGB3XUJCpTf79RTT21LGxCopQeGqnFN73jRTM_VLuHyJG_zSqIXpCoipiFaONKJKl6GMf9raqF9wsnyYoaGBli3WnSVtZyT7R5jpjmB5EAOBC23ZKyZdEACiAEcfPNYaaw-hmJ6ftGvJAfsGr0R1hKgbEpIeVeb22yP_zosqn7Rz8U7BGAuccrIDLq1sjg" alt="糖果粉透明耳罩耳機" class="celeb-alive w-full aspect-square object-cover block" data-stitch-original-src="a1fd2689682b5ccd===../../images/product_headphones.jpg">
+            </div>
+            <div class="p-gutter-sm flex-1 flex flex-col justify-between gap-gutter-xs">
+              <div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">HYPER GLO</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-comic-ink">糖果粉透明耳機</h3>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-xs">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary tabular-nums">NT$ 3,680</span>
+                <button type="button" data-quick-product="headphones" aria-label="查看糖果粉透明耳罩耳機" class="w-8 h-8 rounded-full border-2 border-comic-ink bg-pop-yellow flex items-center justify-center hover:bg-pop-pink hover:text-light-on-primary transition-colors">
+                  <span class="material-symbols-outlined">add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Mobile Navigation Bar (Shell Parity) -->
+    <nav aria-label="主要導覽" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-30 bg-comic-paper border-t-2 border-x-2 border-comic-ink px-gutter-md py-gutter-sm grid grid-cols-4 gap-gutter-xs">
+      <a href="../magazine-home/MagazineHome.html" class="flex flex-col items-center justify-center gap-0.5 py-gutter-xs rounded text-light-on-surface-variant hover:text-comic-ink">
+        <span class="material-symbols-outlined">home</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">首頁</span>
+      </a>
+      <a href="../magazine-home/MagazineHome.html#lookbook" class="flex flex-col items-center justify-center gap-0.5 py-gutter-xs rounded text-light-on-surface-variant hover:text-comic-ink">
+        <span class="material-symbols-outlined">auto_awesome</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">明星</span>
+      </a>
+      <a href="../celebrity-interview/CelebrityInterview.html" class="flex flex-col items-center justify-center gap-0.5 py-gutter-xs rounded text-light-on-surface-variant hover:text-comic-ink">
+        <span class="material-symbols-outlined">mic</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">專訪</span>
+      </a>
+      <a href="#top" class="flex flex-col items-center justify-center gap-0.5 py-gutter-xs rounded bg-pop-yellow border-2 border-comic-ink text-comic-ink">
+        <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">shopping_bag</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">單品</span>
+      </a>
+    </nav>
+
+    <!-- Product Info Modal -->
+    <div id="product-modal" class="hidden fixed inset-0 z-50 bg-light-scrim/60 flex items-end justify-center p-gutter-md">
+      <div class="pop-shadow w-full max-w-md bg-comic-paper border-2 border-comic-ink rounded-lg p-gutter-md flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between border-b-2 border-comic-ink pb-gutter-sm">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">TAGGED ITEM // 單品詳情</span>
+          <button id="close-product-modal" data-component-id="button-icon-close" data-component-type="button" data-component-variant="icon" type="button" aria-label="關閉單品詳情" class="pop-btn pop-shadow-sm inline-flex items-center justify-center w-9 h-9 bg-pop-yellow text-comic-ink border-2 border-comic-ink rounded-full">
+            <span class="material-symbols-outlined">close</span>
+          </button>
+        </div>
+        <div class="flex items-center gap-gutter-md">
+          <img id="modal-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBzpdn6U9gpiLyysxfhgtotCpaoAhZuON1EHPyLO2BskYNEo1zKnW_SP3J0xfL2ogRqlRzE2wsqS1FgbBjDLOS4bU3_HGzR4B912m7QfRHJ3v7XIBt8tEZiaSl4Uhtu1TY6Fcad-y7GiM6ZWD4Pqxwo83EsPELzmuUKcwJvPQik2fKeE_P9Yf7IoB0jMopBZTOU-tlydb-NKzsICZJD3Mj9kMBXFeBUlGqBU6Tz1GD-LNTpU4gazAv4rJYR9g" alt class="w-24 h-24 rounded border-2 border-comic-ink object-cover shrink-0" data-stitch-original-src="b169b5b021993f01===../../images/product_sunglasses.jpg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span id="modal-brand" data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">HYPER GLO</span>
+            <h3 id="modal-name" data-design-text-token="headline-md" class="font-headline text-headline-md text-comic-ink">無框粉紅鏡面墨鏡</h3>
+            <span id="modal-price" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary tabular-nums">NT$ 2,480</span>
+          </div>
+        </div>
+        <p id="modal-desc" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface"></p>
+        <a href="#external-store" class="pop-btn pop-shadow w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-pop-pink text-light-on-primary border-2 border-comic-ink rounded-full font-label text-label-lg">
+          <span data-design-text-token="label-lg">前往品牌官網選購</span>
+          <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span>
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <script data-stitch-original-script="b169b5b021993f01===../../images/product_sunglasses.jpg|||b320a4e12029a521===../../images/product_jacket.jpg|||9692f53cdffaaf02===../../images/product_bag.jpg|||7d07fc7418295775===../../images/product_boots.jpg|||afca8bf07b6c0054===../../images/product_skirt.jpg|||a1fd2689682b5ccd===../../images/product_headphones.jpg">
+    (function () {
+      var products = {
+        sunglasses: { brand: 'HYPER GLO', name: '無框粉紅鏡面墨鏡', price: 'NT$ 2,480', desc: '2000 年代經典無框弧形鏡片，搭配銀色金屬鏡腳，一秒切換千禧偶像氣場。', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBzpdn6U9gpiLyysxfhgtotCpaoAhZuON1EHPyLO2BskYNEo1zKnW_SP3J0xfL2ogRqlRzE2wsqS1FgbBjDLOS4bU3_HGzR4B912m7QfRHJ3v7XIBt8tEZiaSl4Uhtu1TY6Fcad-y7GiM6ZWD4Pqxwo83EsPELzmuUKcwJvPQik2fKeE_P9Yf7IoB0jMopBZTOU-tlydb-NKzsICZJD3Mj9kMBXFeBUlGqBU6Tz1GD-LNTpU4gazAv4rJYR9g' },
+        jacket: { brand: 'NEON TOKYO', name: '桃紅漆皮賽車短夾克', price: 'NT$ 4,680', desc: '高光澤仿漆皮面料搭配俐落白色滾邊線條，短版剪裁拉高腰線比例。', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDLVxRa24LSl0o_39PdBEsPLCTvORjx34x51TZgiamUQz2L9XD5wKGioG8bLiKwHwxh4GG618FKqRU7lHScIL5z_jd074ymQBx7O8UTHjPWkeXtBaUaYjARxYnYMYH3tvo-lEXLq0z47bcbMWioRHbsEfWDefslJ4JPq_OYhdEJi51ZSRLpmIx5BIldCJoEq-NlTm8hT4EqISQrsAgf_MiKjgaX0t6vBmzCQY4xo3vUwljvJ2uB8Uc' },
+        bag: { brand: 'CYBER BUNNY', name: '液態銀鏈條法棍包', price: 'NT$ 3,280', desc: '鏡面液態銀皮革結合粗獷鍍鉻金屬鏈條，派對與街拍的搶眼焦點。', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDAk_xQBqinQzTK6_oa-ISBAk5BVK3Oinlka4b3whzCBMIhhBg4dgZfOtqdk6xgTKvM2njdkgem8h1ZnuxR6NLP3yA34jrf7n-LROf-3dew_5r8SW01tc67BxPQiHDdkjZmAUM_0V_1bVA6NkYEC71dwjlLTNiuqlN8gngG422_4xJRCsDnybpqoHnRYlCkUEOVcRvO--p4BgIThasN7Jlnts_VlOSOoQ777H6jImt28pBmRE0' },
+        boots: { brand: 'STAR POWER', name: '電光銀厚底太空長靴', price: 'NT$ 5,480', desc: '8 公分幾何厚底搭配液態銀合成皮革，展現極致千禧舞台氣場。', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBEURkCPBKnOqRrGrfwfX-_0EHtR9DqLbAbrDXLzdYz_mXKmO_cqd48Jm2jgeKN_MnagMlDRiQbw2cvGarymO6M2_qKCd9z1Jr9732Llg0NJ_pPHBWnQqsYupbageyQTWNpXMaxU0oOTwL5KLEHUTfCraCgqK3bUSVIYiyPKVXfF88KX89jUgiSWfCUzf0N1AkIGJQMM8FLqepnKx1oLZUxqpHpp5506N31FOMoQ3m6Ae9IyGRK' },
+        skirt: { brand: 'NEON TOKYO', name: '水洗復古低腰丹寧短裙', price: 'NT$ 2,880', desc: '刷舊丹寧結合銀色鉚釘腰帶，重現 2000 年代街頭辣妹經典輪廓。', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCY5GyrxxLBfogB2TkHxL_OYGGXY9LQjHH6WsIBSM6yzWx9W3SDsTaf7crQEcq8sHVLg8kMHvoWnJU_FF7lxWMUXC4sBSvktsXeBUDXo2K-W6hV3z74Cl24EWVvsIuEkCfKy_0yd2W5xOvhyvezx_aGVGxPdAV3-FCMGY-AiwxoK5oklqc2uvXJynEcsIfaUiDw7MQG732d-oTeHnJKBkY_ESXo5U22sa8Lwk6kpQIvfXNRlTrzFg' },
+        headphones: { brand: 'HYPER GLO', name: '糖果粉透明耳罩耳機', price: 'NT$ 3,680', desc: '半透明果凍感外殼與銀色金屬頭戴，既是隨身聽配件也是最亮眼頭飾。', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDS-kJumULY1lxZtQt_z6Rmo91zaDhw1txrvjNNNxeVRoYfN92jRQZUo6pozcinsGB3XUJCpTf79RTT21LGxCopQeGqnFN73jRTM_VLuHyJG_zSqIXpCoipiFaONKJKl6GMf9raqF9wsnyYoaGBli3WnSVtZyT7R5jpjmB5EAOBC23ZKyZdEACiAEcfPNYaaw-hmJ6ftGvJAfsGr0R1hKgbEpIeVeb22yP_zosqn7Rz8U7BGAuccrIDLq1sjg' }
+      };
+
+      var activeCat = 'all';
+      var activeBrand = null;
+      var items = document.querySelectorAll('.catalog-item');
+      var countEl = document.getElementById('item-count');
+      var catChips = document.querySelectorAll('.cat-chip');
+      var brandCards = document.querySelectorAll('.brand-card');
+
+      function applyFilter() {
+        var visible = 0;
+        items.forEach(function (el) {
+          var matchCat = activeCat === 'all' || el.getAttribute('data-item-cat') === activeCat;
+          var matchBrand = !activeBrand || el.getAttribute('data-item-brand') === activeBrand;
+          var show = matchCat && matchBrand;
+          el.classList.toggle('hidden', !show);
+          if (show) visible++;
+        });
+        if (countEl) countEl.textContent = '共 ' + visible + ' 件';
+      }
+
+      catChips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          activeCat = chip.getAttribute('data-cat');
+          catChips.forEach(function (c) {
+            var active = c === chip;
+            c.setAttribute('aria-pressed', active ? 'true' : 'false');
+            c.classList.toggle('bg-comic-ink', active);
+            c.classList.toggle('text-pop-yellow', active);
+            c.classList.toggle('bg-comic-paper', !active);
+            c.classList.toggle('text-comic-ink', !active);
+          });
+          applyFilter();
+        });
+      });
+
+      brandCards.forEach(function (card) {
+        card.addEventListener('click', function () {
+          var b = card.getAttribute('data-brand');
+          activeBrand = activeBrand === b ? null : b;
+          brandCards.forEach(function (c) {
+            var isSel = c.getAttribute('data-brand') === activeBrand;
+            c.classList.toggle('bg-pop-yellow', isSel);
+            c.classList.toggle('bg-light-surface-container-lowest', !isSel);
+          });
+          applyFilter();
+        });
+      });
+
+      var resetBtn = document.getElementById('reset-brand');
+      if (resetBtn) {
+        resetBtn.addEventListener('click', function () {
+          activeBrand = null;
+          brandCards.forEach(function (c) {
+            c.classList.remove('bg-pop-yellow');
+            c.classList.add('bg-light-surface-container-lowest');
+          });
+          applyFilter();
+        });
+      }
+
+      var modal = document.getElementById('product-modal');
+      var closeBtn = document.getElementById('close-product-modal');
+      var quickBtns = document.querySelectorAll('[data-quick-product]');
+      function openModal(key) {
+        var item = products[key];
+        if (!item) return;
+        document.getElementById('modal-img').src = item.img;
+        document.getElementById('modal-img').alt = item.name;
+        document.getElementById('modal-brand').textContent = item.brand;
+        document.getElementById('modal-name').textContent = item.name;
+        document.getElementById('modal-price').textContent = item.price;
+        document.getElementById('modal-desc').textContent = item.desc;
+        modal.classList.remove('hidden');
+      }
+      quickBtns.forEach(function (btn) { btn.addEventListener('click', function () { openModal(btn.getAttribute('data-quick-product')); }); });
+      if (closeBtn) closeBtn.addEventListener('click', function () { modal.classList.add('hidden'); });
+      if (modal) modal.addEventListener('click', function (e) { if (e.target === modal) modal.classList.add('hidden'); });
+    })();
+  </script>
+
+
+</body></html>
