@@ -91,10 +91,11 @@ npm run preview
 
 ## 部署限制與注意事項
 
-1. **外部圖片來源限制（重要，已實測驗證）**：`src/data/magazineData.ts` 中的 14 張圖片皆指向 Google AI Studio 外部連結（`https://lh3.googleusercontent.com/aida/...`）。經實際 HTTP 檢查（未帶 Google 登入 Cookie）：
-   - 其中 **13 張**會重新導向至 `accounts.google.com` 並回傳 `text/html`（登入頁，非圖片檔）。
-   - 其中 **1 張**（`trendMetallicDetail`）直接回傳 `400 text/html`。
-   - 因此部署到 GitHub Pages（或一般訪客 / 無痕視窗開啟）時，圖片會觸發 `PopImage` 的 `onError` 並顯示備援佔位圖示（`Sparkles` 卡片）。若需公開穩定顯示圖片，請先從 Google AI Studio 下載圖片檔放入專案本地（例如 `public/images/`）並更新 `src/data/magazineData.ts` 路徑，或改用可公開存取的圖床 URL。
+1. **外部圖片來源限制（重要，已實測驗證）**：`src/data/magazineData.ts` 中的 14 張圖片皆指向 Google AI Studio / Stitch 產生的外部連結（`https://lh3.googleusercontent.com/aida/...`）。經逐一比對原始設計稿 `design/*.html` 並執行 HTTP 實測（未帶 Google 登入 Cookie）：
+   - 先前 `trendMetallicDetail` 漏了一個連字號（`-`），導致回傳 `400`，已依 `design/_______Y2K_____.html` 補齊並與其他連結一致。
+   - **全部 14 張連結**在未登入 Google 帳號的環境下（例如其他訪客或無痕視窗），皆會重新導向至 `accounts.google.com` 並回傳 `text/html` 登入頁（非圖片檔），因而觸發 `PopImage` 顯示備援佔位卡片（`Sparkles`）。
+   - 專案內與 Git 歷史均**不包含**原始本地圖片檔（`design/*.html` 內記錄的原檔名為 `../../images/*.jpg`，共 14 張：`hero_celeb_lookbook.jpg`、`product_sunglasses.jpg`、`product_jacket.jpg`、`product_bag.jpg`、`product_boots.jpg`、`product_skirt.jpg`、`product_headphones.jpg`、`interview_linda.jpg`、`interview_kai.jpg`、`interview_linda_backstage.jpg`、`celeb_minji_street.jpg`、`celeb_yuna_harajuku.jpg`、`trend_hero_runway.jpg`、`trend_metallic_detail.jpg`）。
+   - 若要讓所有公開訪客都能穩定看到圖片，請將上述 14 張原圖放入 `public/images/`，再改用 `${import.meta.env.BASE_URL}images/<檔名>` 引用（即可完全相容 GitHub Pages 子路徑）。
 2. **外部字體與圖示 CDN**：字體與 Material Symbols 圖示來自 Google Fonts，離線或受限網路環境下可能退回系統預設字體。
 3. **無後端 API / 資料庫**：週報訂閱、文章書籤與單品收藏皆儲存於瀏覽器 `localStorage`（僅保留在使用者裝置中）。`package.json` 內保留了 AI Studio 匯入時附帶的 `@google/genai`、`express`、`dotenv` 等套件，目前前端原始碼未使用它們，為避免不必要更動故暫予保留。
 4. **GitHub Pages 子路徑設定**：`vite.config.ts` 已改為讀取 `process.env.VITE_BASE_PATH || '/'`，避免部署至 `/pop-fashion-magazine/` 時 CSS/JS 資源發生 404。
@@ -112,5 +113,9 @@ npm run preview
   - 新增 `.github/workflows/deploy.yml` 並完善 `.gitignore`。
 - **本地驗證紀錄**：
   - `npm run dev` 已於 `http://localhost:3000/` 啟動，經 HTTP 檢查首頁與原始模組（`/`、`/src/main.tsx`、`/src/App.tsx`、`/src/index.css`）皆回傳 `200`。
-  - 外部圖片 URL 實測確認：13 張導向 `accounts.google.com` 登入頁、1 張（`trendMetallicDetail`）回傳 `400`，已列入上方「部署限制與注意事項」。
+  - 圖片 URL 檢查與修正：
+    - 確認 14 張圖片均為 `https://lh3.googleusercontent.com/aida/...` 外部連結，無本機絕對路徑或檔名大小寫錯誤。
+    - 發現並修正 `trendMetallicDetail` 缺少 1 個 `-` 字元導致 HTTP `400` 的錯誤（已與 `design/_______Y2K_____.html` 100% 同步）。
+    - 修正 `PopImage.tsx` 在切換 `src` 時重設 `failed` 狀態，避免切換單品熱點時卡在備援佔位卡片。
+    - 已記錄外部連結需 Google 登入驗證的公開部署限制與 14 張缺少的原始圖片檔名。
   - 備註：因本機 Chrome 未開啟遠端偵錯（`chrome://inspect/#remote-debugging`），未能執行自動化瀏覽器點擊檢查，建議直接開啟 `http://localhost:3000/` 進行視覺與互動覆核。

@@ -103,7 +103,7 @@ export const IMAGES = {
   trendHeroRunway:
     'https://lh3.googleusercontent.com/aida/ALJJyrC_0poKenBiaK_QYcouPowDm3rgXbtLSnEc9TE6gfQVEgqM1ZrhJHTpA59PKbNVgkFYnSgBim6WBGJARwcTHB3XNfTpvX-iEkssmIGKOMfaHZFQN2fMZSr9OGOUr9uuDGms5xqgJTTHYt-OEvFRtG88cIo-toz_tXPfX7G_u0k_jwxVnBLXK9AaWsGkr2pHmXXYLPVgS7wuBryq9IrQLnWbdcYokCpJGv_qkBzEw9uzntsPU2ficGGBnf2f',
   trendMetallicDetail:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCmdvDnrH5eIQkzxEIiMHq1qI2fnxSql2EokUt8YZWKBMJ5SmkvKAgHmg_R66P27bPgj1PdYDj7LnQTWGGh4bQQBIzlGh_0ywkuQbYRx_IZCHZ2GphcE3_4Auzx2grSdecfx6dxCzfXfDXutDu9nLU7MB0gAEMtypbwQ9rud7XpC6nBaWEXT7Nk3U-ypWbJ1PuR15XtEa-Rx2pcHXOKbYojb9wj4GRwswYKQSD5sbLF433H2d1aw_G3ZsU-tLW0A',
+    'https://lh3.googleusercontent.com/aida/ALJJyrCmdvDnrH5eIQkzxEIiMHq1qI2fnxSql2EokUt8YZWKBMJ5SmkvKAgHmg_R66P27bPgj1PdYDj7LnQTWGGh4b-QQBIzlGh_0ywkuQbYRx_IZCHZ2GphcE3_4Auzx2grSdecfx6dxCzfXfDXutDu9nLU7MB0gAEMtypbwQ9rud7XpC6nBaWEXT7Nk3U-ypWbJ1PuR15XtEa-Rx2pcHXOKbYojb9wj4GRwswYKQSD5sbLF433H2d1aw_G3ZsU-tLW0A',
 } as const;
 
 export const PRODUCTS: Record<ProductId, Product> = {
